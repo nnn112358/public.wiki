@@ -1,7 +1,7 @@
 ----
-[[はてぶ>>https://b.hatena.ne.jp/enoyou/bookmark]]
+[はてぶ](https://b.hatena.ne.jp/enoyou/bookmark)
 
-[[スイッチサイエンス>https://www.switch-science.com/catalog/list/?keyword=ANOKEN]]
+[スイッチサイエンス](https://www.switch-science.com/catalog/list/?keyword=ANOKEN)
 
 ---
 ・e幹事高速化
