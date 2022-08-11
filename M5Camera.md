@@ -1,3 +1,50 @@
+技術書同人誌博覧会
+https://gishohaku.dev/
+
+プリンを見守る技術～M5Cameraで作るセキュアな世界～
+
+・M5Cameraのセットアップ
+・M5Cameraの画像をM5Stackで表示する
+・M5Cameraの画像をMqttで送信する
+・esp-whoで顔を検出する。
+・M5Cameraの画像をラズベリーパイで受信する
+・
+
+・M5Cameraとは
+PSRAMとイメージセンサOV2640を搭載した、ESP32ベースの小型カメラユニットです。Arduino IDEを使ってプログラムすることもできます。
+M5Stackが発売しています。
+小型でつかいやすいカメラです
+M5Camera Type A と Type Bがあります。日本のスイッチサイエンスで取り扱っているものは、Type Bです。
+
+
+・M5Cameraの開発環境のインストール
+<https://robotzero.one/esp32-cam-arduino-ide/>
+
+
+・写真を保存する
+・写真をWEBで公開する
+「ファイル」 ->「スケッチ例」 -> 「ESP32」 -> 「Camera」 -> 「CameraWebServer」
+
+・M5Cameraの画像をラズベリーパイで受信する
+https://qiita.com/nnn112358/items/a4b0b8f2c6dbea2ecb74
+
+・写真をLINEに投稿する→プリンを守る技術
+・M5Cameraの画像をM5Stackで表示する→プリンを守る技術
+・M5Cameraの画像をMqttで送信する
+・esp-whoで顔を検出する。
+https://robotzero.one/esp-who-recognition-with-names/
+https://robotzero.one/esp32-face-door-entry/
+
+
+
+・QRコードを検出する。
+
+
+
+ーーー
+***
+
+
 CameraWebServer
 https://github.com/espressif/arduino-esp32/tree/master/libraries/ESP32/examples/Camera/CameraWebServer
 
